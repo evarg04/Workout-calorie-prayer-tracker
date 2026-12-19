@@ -50,7 +50,7 @@ Pick one and the app loads each day's workout, with sets, reps, and rest times:
 | Program | Days | Best for |
 |---|---|---|
 | **FST-7** (Hany Rambod; used with Mr. Olympia winners Jay Cutler and Phil Heath) | 5 | Size and fullness. Heavy 3 × 8–12 work, then a 7-set short-rest finisher |
-| **Push/Pull/Legs** (the r/Fitness beginner PPL) | 6 | Fast size and strength. Linear 5×5 main lifts plus 8–12 accessories. Both push days lead with a heavy chest press (flat bench, then incline); overhead press is 3 sets on each |
+| **Push/Pull/Legs** (the r/Fitness beginner PPL) | 6 | Fast size and strength. Linear 5×5 main lifts plus 8–12 accessories. Both push days lead with a heavy chest press (flat bench, then incline); overhead press is 3 sets on each. Every body part ends with one FST-7 finisher |
 | **Upper/Lower Hypertrophy**, built on Schoenfeld et al. (2016, 2017) | 4 | Best all-round choice while cutting. 2× per week frequency, 10–20 sets per muscle |
 | **5/3/1 Boring But Big** (Jim Wendler) | 4 | Long-term strength. Training-max waves with a built-in deload week |
 | **Novice Linear Progression** (Starting Strength model) | 3 | New lifters. Add weight every session |
