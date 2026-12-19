@@ -58,8 +58,8 @@ export const PROGRAMS = {
       { name: "Pull B (Row)", ex: [
         ["Barbell Row", 5, 5, 5, 150, "Last set: as many good reps as you can."], ["Lat Pulldown", 3, 8, 12, 90], ["Seated Cable Row", 3, 8, 12, 90],
         ["Face Pull", 5, 15, 20, 60], ["Hammer Curl", 4, 8, 12, 60], ["Dumbbell Curl", 4, 8, 12, 60]] },
-      { name: "Push B (Overhead Press)", ex: [
-        ["Overhead Press", 5, 5, 5, 180, "Last set: as many good reps as you can."], ["Bench Press", 3, 8, 12, 120], ["Incline Dumbbell Press", 3, 8, 12, 90],
+      { name: "Push B (Incline Chest)", ex: [
+        ["Incline Barbell Press", 5, 5, 5, 180, "Last set: as many good reps as you can."], ["Overhead Press", 3, 5, 5, 150], ["Flat Dumbbell Press", 3, 8, 12, 90],
         ["Triceps Rope Pushdown", 3, 8, 12, 60], ["Dumbbell Lateral Raise", 3, 15, 20, 60], ["Overhead Cable Triceps Extension", 3, 8, 12, 60]] },
       { name: "Legs B", ex: [
         ["Back Squat", 3, 5, 5, 180, "Last set: as many good reps as you can."], ["Romanian Deadlift", 3, 8, 12, 120], ["Leg Press", 3, 8, 12, 120],
