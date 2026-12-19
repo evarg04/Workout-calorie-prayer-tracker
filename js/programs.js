@@ -43,27 +43,29 @@ export const PROGRAMS = {
     author: "The r/Fitness beginner PPL (Metallicadpa)",
     days: 6, level: "Beginner–intermediate", deloadEvery: 8,
     bestFor: "Fast strength and size gains with a lot of practice on the big lifts.",
-    about: "One of the most-used free programs online. Each muscle is trained twice a week (research shows 2× beats 1× for growth). Main lifts use linear progression: when you hit every 5-rep set, add weight next session. Accessories use 8–12 double progression. On the last set of each main lift, do as many good reps as you can.",
+    about: "One of the most-used free programs online. Each muscle is trained twice a week (research shows 2× beats 1× for growth). Main lifts use linear progression: when you hit every 5-rep set, add weight next session. Accessories use 8–12 double progression. On the last set of each main lift, do as many good reps as you can. Each body part ends with one FST-7 finisher (7 short-rest sets for a pump).",
     schedule: "Pull, Push, Legs, Pull, Push, Legs, rest.",
     plan: [
       { name: "Pull A (Deadlift)", ex: [
         ["Deadlift", 1, 5, 5, 180, "One heavy set of 5+ (as many good reps as you can)."], ["Lat Pulldown", 3, 8, 12, 90], ["Seated Cable Row", 3, 8, 12, 90],
-        ["Face Pull", 5, 15, 20, 60], ["Hammer Curl", 4, 8, 12, 60], ["Dumbbell Curl", 4, 8, 12, 60]] },
+        ["Straight-Arm Pulldown", 7, 10, 12, 40, FST], ["Face Pull", 5, 15, 20, 60], ["Hammer Curl", 4, 8, 12, 60], ["Cable Curl", 7, 10, 12, 40, FST]] },
       { name: "Push A (Bench)", ex: [
-        ["Bench Press", 5, 5, 5, 180, "Last set: as many good reps as you can."], ["Overhead Press", 3, 8, 12, 120], ["Incline Dumbbell Press", 3, 8, 12, 90],
-        ["Triceps Rope Pushdown", 3, 8, 12, 60], ["Dumbbell Lateral Raise", 3, 15, 20, 60], ["Overhead Cable Triceps Extension", 3, 8, 12, 60]] },
+        ["Bench Press", 5, 5, 5, 180, "Last set: as many good reps as you can."], ["Incline Dumbbell Press", 3, 8, 12, 90], ["Pec Deck Fly", 7, 8, 12, 40, FST],
+        ["Overhead Press", 3, 8, 12, 120], ["Dumbbell Lateral Raise", 3, 15, 20, 60], ["Cable Lateral Raise", 7, 12, 15, 40, FST],
+        ["Overhead Cable Triceps Extension", 3, 8, 12, 60], ["Triceps Rope Pushdown", 7, 8, 12, 40, FST]] },
       { name: "Legs A", ex: [
         ["Back Squat", 3, 5, 5, 180, "Last set: as many good reps as you can."], ["Romanian Deadlift", 3, 8, 12, 120], ["Leg Press", 3, 8, 12, 120],
-        ["Lying Leg Curl", 3, 8, 12, 60], ["Standing Calf Raise", 5, 8, 12, 60]] },
+        ["Leg Extension", 7, 10, 12, 40, FST], ["Lying Leg Curl", 3, 8, 12, 60], ["Standing Calf Raise", 5, 8, 12, 60]] },
       { name: "Pull B (Row)", ex: [
         ["Barbell Row", 5, 5, 5, 150, "Last set: as many good reps as you can."], ["Lat Pulldown", 3, 8, 12, 90], ["Seated Cable Row", 3, 8, 12, 90],
-        ["Face Pull", 5, 15, 20, 60], ["Hammer Curl", 4, 8, 12, 60], ["Dumbbell Curl", 4, 8, 12, 60]] },
+        ["Straight-Arm Pulldown", 7, 10, 12, 40, FST], ["Face Pull", 5, 15, 20, 60], ["Hammer Curl", 4, 8, 12, 60], ["Cable Curl", 7, 10, 12, 40, FST]] },
       { name: "Push B (Incline Chest)", ex: [
-        ["Incline Barbell Press", 5, 5, 5, 180, "Last set: as many good reps as you can."], ["Overhead Press", 3, 5, 5, 150], ["Flat Dumbbell Press", 3, 8, 12, 90],
-        ["Triceps Rope Pushdown", 3, 8, 12, 60], ["Dumbbell Lateral Raise", 3, 15, 20, 60], ["Overhead Cable Triceps Extension", 3, 8, 12, 60]] },
+        ["Incline Barbell Press", 5, 5, 5, 180, "Last set: as many good reps as you can."], ["Flat Dumbbell Press", 3, 8, 12, 90], ["Pec Deck Fly", 7, 8, 12, 40, FST],
+        ["Overhead Press", 3, 5, 5, 150], ["Dumbbell Lateral Raise", 3, 15, 20, 60], ["Cable Lateral Raise", 7, 12, 15, 40, FST],
+        ["Overhead Cable Triceps Extension", 3, 8, 12, 60], ["Triceps Rope Pushdown", 7, 8, 12, 40, FST]] },
       { name: "Legs B", ex: [
         ["Back Squat", 3, 5, 5, 180, "Last set: as many good reps as you can."], ["Romanian Deadlift", 3, 8, 12, 120], ["Leg Press", 3, 8, 12, 120],
-        ["Lying Leg Curl", 3, 8, 12, 60], ["Standing Calf Raise", 5, 8, 12, 60]] },
+        ["Leg Extension", 7, 10, 12, 40, FST], ["Lying Leg Curl", 3, 8, 12, 60], ["Standing Calf Raise", 5, 8, 12, 60]] },
     ],
   },
 
